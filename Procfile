@@ -1,0 +1,1 @@
+web: gunicorn app_prod:app --workers 3 --bind 0.0.0.0:$PORT
